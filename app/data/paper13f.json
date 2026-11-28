@@ -4,7 +4,7 @@
  "rules": "research/13f-protokoll.md",
  "start": "2026-11-05",
  "start_capital": 100000.0,
- "updated_at": "2026-11-21T14:55:34+00:00",
+ "updated_at": "2026-11-28T15:48:57+00:00",
  "managers": [
   "Berkshire Hathaway",
   "Baupost Group",
@@ -17,338 +17,338 @@
   "ValueAct",
   "Duquesne Family Office"
  ],
- "value": 89736.04,
- "spy_value": 90115.88,
+ "value": 95422.13,
+ "spy_value": 95146.78,
  "holdings": [
   {
    "ticker": "AMZN",
    "shares": 34.7792,
-   "value": 8584.21
+   "value": 8838.1
   },
   {
    "ticker": "GOOG",
    "shares": 19.5582,
-   "value": 5163.37
+   "value": 5328.44
   },
   {
    "ticker": "META",
    "shares": 7.7959,
-   "value": 4372.26
+   "value": 4903.32
   },
   {
    "ticker": "NTRA",
    "shares": 14.9727,
-   "value": 4093.54
+   "value": 4552.16
   },
   {
    "ticker": "V",
    "shares": 9.0935,
-   "value": 3654.41
-  },
-  {
-   "ticker": "AAPL",
-   "shares": 9.8233,
-   "value": 3365.08
+   "value": 3906.21
   },
   {
    "ticker": "BN",
    "shares": 87.7516,
-   "value": 3312.62
+   "value": 3630.28
+  },
+  {
+   "ticker": "AAPL",
+   "shares": 9.8233,
+   "value": 3522.05
   },
   {
    "ticker": "GOOGL",
    "shares": 11.1843,
-   "value": 2967.08
+   "value": 3075.23
   },
   {
    "ticker": "BRK-B",
    "shares": 4.5834,
-   "value": 2612.52
+   "value": 2661.97
   },
   {
    "ticker": "PDD",
    "shares": 29.6941,
-   "value": 2484.8
+   "value": 2625.85
   },
   {
    "ticker": "MA",
    "shares": 3.9175,
-   "value": 2450.76
+   "value": 2612.83
   },
   {
    "ticker": "QSR",
    "shares": 31.6451,
-   "value": 2307.24
-  },
-  {
-   "ticker": "MSFT",
-   "shares": 4.5224,
-   "value": 2191.21
+   "value": 2425.91
   },
   {
    "ticker": "UBER",
    "shares": 34.1056,
-   "value": 2164.68
+   "value": 2272.46
+  },
+  {
+   "ticker": "MSFT",
+   "shares": 4.5224,
+   "value": 2228.88
   },
   {
    "ticker": "MU",
    "shares": 3.178,
-   "value": 1889.37
+   "value": 2056.02
   },
   {
    "ticker": "NVDA",
    "shares": 13.1899,
-   "value": 1655.73
+   "value": 1984.95
   },
   {
    "ticker": "UNM",
    "shares": 20.8844,
-   "value": 1585.13
+   "value": 1727.14
   },
   {
    "ticker": "AXP",
    "shares": 5.1086,
-   "value": 1541.26
+   "value": 1616.36
   },
   {
    "ticker": "MCO",
    "shares": 3.2492,
-   "value": 1516.8
+   "value": 1585.39
   },
   {
    "ticker": "KKR",
    "shares": 16.1883,
-   "value": 1433.32
+   "value": 1550.52
   },
   {
    "ticker": "BRK-A",
    "shares": 0.0016,
-   "value": 1381.23
+   "value": 1409.97
   },
   {
    "ticker": "CRM",
    "shares": 6.7931,
-   "value": 1226.97
+   "value": 1346.47
   },
   {
    "ticker": "KO",
    "shares": 12.2717,
-   "value": 1190.23
-  },
-  {
-   "ticker": "ELV",
-   "shares": 2.7887,
-   "value": 1100.07
+   "value": 1195.26
   },
   {
    "ticker": "TSM",
    "shares": 3.3464,
-   "value": 1066.54
+   "value": 1182.43
   },
   {
-   "ticker": "BLK",
-   "shares": 0.8984,
-   "value": 989.83
+   "ticker": "ELV",
+   "shares": 2.7887,
+   "value": 1096.55
   },
   {
    "ticker": "RKT",
    "shares": 70.5113,
-   "value": 969.53
+   "value": 1061.9
   },
   {
    "ticker": "STX",
    "shares": 2.0809,
-   "value": 950.99
+   "value": 1060.55
   },
   {
-   "ticker": "GPC",
-   "shares": 7.9172,
-   "value": 938.27
+   "ticker": "BLK",
+   "shares": 0.8984,
+   "value": 1048.45
   },
   {
    "ticker": "DE",
    "shares": 1.5183,
-   "value": 925.0
+   "value": 993.31
   },
   {
-   "ticker": "ROP",
-   "shares": 1.9355,
-   "value": 889.99
+   "ticker": "GPC",
+   "shares": 7.9172,
+   "value": 981.73
   },
   {
    "ticker": "CRH",
    "shares": 9.596,
-   "value": 844.93
+   "value": 941.46
+  },
+  {
+   "ticker": "ROP",
+   "shares": 1.9355,
+   "value": 937.64
   },
   {
    "ticker": "FERG",
    "shares": 3.4421,
-   "value": 828.23
-  },
-  {
-   "ticker": "BAC",
-   "shares": 17.5427,
-   "value": 825.21
-  },
-  {
-   "ticker": "EWBC",
-   "shares": 6.7295,
-   "value": 817.91
-  },
-  {
-   "ticker": "HHH",
-   "shares": 10.0727,
-   "value": 769.96
+   "value": 901.51
   },
   {
    "ticker": "CSGP",
    "shares": 25.3629,
-   "value": 751.0
+   "value": 885.67
+  },
+  {
+   "ticker": "BAC",
+   "shares": 17.5427,
+   "value": 860.82
+  },
+  {
+   "ticker": "EWBC",
+   "shares": 6.7295,
+   "value": 843.61
+  },
+  {
+   "ticker": "HHH",
+   "shares": 10.0727,
+   "value": 802.19
   },
   {
    "ticker": "LYV",
    "shares": 4.2608,
-   "value": 745.48
+   "value": 777.13
   },
   {
    "ticker": "COF",
    "shares": 4.1506,
-   "value": 741.55
+   "value": 767.58
   },
   {
    "ticker": "FLEX",
    "shares": 10.803,
-   "value": 715.59
+   "value": 753.72
   },
   {
    "ticker": "KEYS",
    "shares": 2.6618,
-   "value": 696.09
+   "value": 741.95
   },
   {
    "ticker": "EWY",
    "shares": 4.9016,
-   "value": 604.18
+   "value": 665.94
   },
   {
    "ticker": "FOXA",
    "shares": 9.5399,
-   "value": 600.16
-  },
-  {
-   "ticker": "ADI",
-   "shares": 1.7184,
-   "value": 594.42
-  },
-  {
-   "ticker": "CVX",
-   "shares": 2.8114,
-   "value": 585.81
-  },
-  {
-   "ticker": "FICO",
-   "shares": 0.8308,
-   "value": 576.81
+   "value": 626.01
   },
   {
    "ticker": "WCC",
    "shares": 2.0256,
-   "value": 571.29
+   "value": 612.93
   },
   {
-   "ticker": "YPF",
-   "shares": 16.5335,
-   "value": 534.36
+   "ticker": "CVX",
+   "shares": 2.8114,
+   "value": 597.28
   },
   {
-   "ticker": "CPRT",
-   "shares": 17.1328,
-   "value": 532.66
+   "ticker": "ADI",
+   "shares": 1.7184,
+   "value": 594.56
   },
   {
-   "ticker": "UNP",
-   "shares": 1.7705,
-   "value": 508.64
-  },
-  {
-   "ticker": "GS",
-   "shares": 0.6243,
-   "value": 493.62
+   "ticker": "FICO",
+   "shares": 0.8308,
+   "value": 588.66
   },
   {
    "ticker": "INSM",
    "shares": 3.4234,
-   "value": 483.83
+   "value": 583.49
   },
   {
-   "ticker": "OXY",
-   "shares": 8.9281,
-   "value": 481.22
-  },
-  {
-   "ticker": "SPOT",
-   "shares": 0.8301,
-   "value": 478.98
+   "ticker": "CPRT",
+   "shares": 17.1328,
+   "value": 568.81
   },
   {
    "ticker": "U",
    "shares": 10.5318,
-   "value": 471.3
+   "value": 529.75
+  },
+  {
+   "ticker": "UNP",
+   "shares": 1.7705,
+   "value": 527.41
+  },
+  {
+   "ticker": "YPF",
+   "shares": 16.5335,
+   "value": 526.59
+  },
+  {
+   "ticker": "SPOT",
+   "shares": 0.8301,
+   "value": 514.96
   },
   {
    "ticker": "SE",
    "shares": 7.3696,
-   "value": 461.56
+   "value": 509.31
   },
   {
-   "ticker": "AON",
-   "shares": 1.3532,
-   "value": 450.71
-  },
-  {
-   "ticker": "VST",
-   "shares": 3.8748,
-   "value": 446.57
+   "ticker": "GS",
+   "shares": 0.6243,
+   "value": 507.47
   },
   {
    "ticker": "TOST",
    "shares": 14.197,
-   "value": 446.07
+   "value": 492.21
+  },
+  {
+   "ticker": "OXY",
+   "shares": 8.9281,
+   "value": 483.63
+  },
+  {
+   "ticker": "VST",
+   "shares": 3.8748,
+   "value": 475.24
+  },
+  {
+   "ticker": "AON",
+   "shares": 1.3532,
+   "value": 471.49
   },
   {
    "ticker": "EWZ",
    "shares": 13.5669,
-   "value": 387.2
+   "value": 449.34
   },
   {
    "ticker": "CB",
    "shares": 1.0355,
-   "value": 384.84
+   "value": 394.56
   },
   {
    "ticker": "RVMD",
    "shares": 1.81,
-   "value": 291.77
+   "value": 314.9
   },
   {
    "ticker": "TME",
    "shares": 31.029,
-   "value": 276.47
+   "value": 313.39
   },
   {
    "ticker": "CROX",
    "shares": 1.6496,
-   "value": 255.15
+   "value": 267.27
   },
   {
    "ticker": "SEG",
    "shares": 3.6962,
-   "value": 69.27
+   "value": 73.04
   },
   {
    "ticker": "HTZ",
    "shares": 35.3033,
-   "value": 39.19
+   "value": 39.89
   }
  ],
  "history": [
@@ -411,6 +411,26 @@
    "day": "2026-11-20",
    "value": 89736.04,
    "spy": 90115.88
+  },
+  {
+   "day": "2026-11-23",
+   "value": 93724.81,
+   "spy": 94359.02
+  },
+  {
+   "day": "2026-11-24",
+   "value": 93547.09,
+   "spy": 93900.49
+  },
+  {
+   "day": "2026-11-25",
+   "value": 93810.66,
+   "spy": 93628.76
+  },
+  {
+   "day": "2026-11-27",
+   "value": 95422.13,
+   "spy": 95146.78
   }
  ],
  "events": [
